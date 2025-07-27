@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitalLibraryManager", "DigitalLibraryManager.csproj", "{C3489355-BF54-E3E4-FFC3-2554D9DE89CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C3489355-BF54-E3E4-FFC3-2554D9DE89CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3489355-BF54-E3E4-FFC3-2554D9DE89CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3489355-BF54-E3E4-FFC3-2554D9DE89CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3489355-BF54-E3E4-FFC3-2554D9DE89CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2E5C7A8-6372-4AB6-83C6-47ABF45D8870}
+	EndGlobalSection
+EndGlobal
